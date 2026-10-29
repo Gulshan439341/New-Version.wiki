@@ -1,0 +1,1 @@
+GitHub is a web-based platform used by developers to store, manage, track, and collaborate on software code. Think of it as a "cloud-based vault" or a Google Drive specifically built for programming projects. It acts as a social network for software engineers, allowing teams around the world to work t
